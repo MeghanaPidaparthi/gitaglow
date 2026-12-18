@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+chromadb
+pydantic
+google-genai
+python-dotenv
